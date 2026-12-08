@@ -22,3 +22,23 @@ L'absence d'API IA au moment de chaque réponse peut limiter les frais récurren
 ## Ce qui dépend encore d'Internet
 
 L'usage peut être autonome *si les ressources sont installées et les liens externes facultatifs*. **GitHub**, la recherche de sources nouvelles, les mises à jour, l'hébergement public ou les échanges avec des outils d'IA durant l'édition, eux, peuvent exiger Internet. Hors ligne à l'exécution n'est pas synonyme de hors ligne pour tout le cycle de conception.
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Exigences de confidentialité, pas une preuve de déploiement.
+
+### Séquence de qualification obligatoire
+
+1. Revue sécurité des API Konnaxion et Orgo utilisées.
+2. Tests d'isolation avec **deux classes, deux élèves, deux enseignants et deux Worlds**.
+3. Tests de droits anonymes, permissions révoquées, ID devinés, ressources directes, messages privés, QR copiés et retries.
+4. Validation de la conservation et des audiences du portfolio et des évaluations.
+5. Essai supervisé avec identités fictives, puis autorisations institutionnelles nécessaires avant toute utilisation avec de vrais enfants.
+
+**Blocage de production :** tant que ces conditions ne sont pas remplies, les interactions restent des simulations ou des maquettes, et toutes les données de tests doivent être synthétiques.
+
+### Qualifier les accès par surface
+
+Le [module scolaire de Konnaxion](https://github.com/Rejean-McCormick/Konnaxion/blob/main/backend/konnaxion/keenkonnect/school_access.py) donne le point de départ pour examiner les permissions collaboratives. Qualifier séparément la lecture, l’écriture, les médias et la visibilité du portfolio, avec les données de test et les droits prévus. Les contrôles du lot multicanal (`11_LOT_CODE_MULTICANAL_2026_11_11.md`) s’inscrivent dans cette recette par propriétaire.
+
+Source du dépôt : `docs/architecture-collaborative/08_SECURITE_ET_CONFIDENTIALITE.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

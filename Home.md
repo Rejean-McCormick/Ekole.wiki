@@ -1,6 +1,14 @@
 # Wiki Ekole — apprendre avec un réseau de connaissances
 
-Bienvenue dans la documentation d'**Ekole**, prototype d'école primaire numérique bâti autour de **connaissances structurées et reliées**. L'objectif n'est pas de multiplier des pages générées : c'est de créer une base qui peut être comprise, améliorée, reliée à d'autres connaissances et projetée dans des expériences d'apprentissage.
+> **Actualisation — 7 décembre 2026.** Les lots du 11 et du 23 novembre étendent l’aperçu enseignant synthétique et corrigent les contrôles inter-dépôts ; aucune admission scolaire réelle.
+
+- [Tandem et validation interdepots](Tandem-et-validation-interdepots)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+**État du code au 27 octobre 2026** : Le code actuel distingue un moteur neutre et deux dépôts de contenu; les anciennes instructions de démarrage depuis une racine unique sont obsolètes. Consultez [État vérifié du code — 27 octobre 2026](Etat-du-code-2026-10-27) pour les preuves et limites.
+
+
+Bienvenue dans la documentation d'**Ekole**, moteur pédagogique neutre (avec des contenus scolaires dans des dépôts frères) bâti autour de **connaissances structurées et reliées**. L'objectif n'est pas de multiplier des pages générées : c'est de créer une base qui peut être comprise, améliorée, reliée à d'autres connaissances et projetée dans des expériences d'apprentissage.
 
 ## Les grandes idées
 
@@ -26,3 +34,7 @@ Bienvenue dans la documentation d'**Ekole**, prototype d'école primaire numéri
 Le dépôt de travail rassemble **202 structures de cours**, des interfaces Élève/Enseignant/Core, une bibliothèque d'exercices déterministes, des outils d'images et plusieurs Kristals de connaissances autonomes. La **couverture pédagogique et la qualification** de ces éléments varient. Les publications Kristal v10, les langues autres que le français canadien et les usages scolaires institutionnels ne doivent jamais être supposés validés par la seule présence d'un fichier.
 
 > Lire le wiki comme une **documentation de projet**, non comme une publicité de fonctionnalités toutes achevées.
+
+## Contrôle des intégrations (27 octobre 2026)
+
+Voir [[Integration-Verification-2026-10-27]] pour les versions et frontières des dépôts satellites, avec preuves et limites.

@@ -1,5 +1,22 @@
 # IA, qualité, provenance et revue pédagogique
 
+## Évaluation et preuve locale ne sont pas la publication
+
+Le registre `tandem/portfolio_ledger.py` distingue attribution, observation, revue enseignant et candidats au portfolio. Une répétition identique de `event_ref` est idempotente ; une réutilisation avec un contenu différent est refusée. Le rapport conserve `maitrise_automatique: false` et l’export des candidats conserve `publication_authorized: false` et `konnaxion_portfolio_written: false`. Les 22 tests ciblés V11 (projection, registre, gate de publication) passent ; aucune autorité scolaire réelle n’est déduite. Voir [Tandem et validation interdepots](Tandem-et-validation-interdepots).
+
+## Preuves locales et publication : comportement du journal Tandem
+
+Le journal local `tandem/portfolio_ledger.py` sépare `preuve`, `revue` et `portfolio_candidates`. Une preuve lie références d’événement, séance, élève, tâche et source, niveau d’assistance et observation (800 caractères au maximum). Le contenu est haché : rejouer le même événement avec le même contenu retourne `False` sans duplication ; réutiliser l'identifiant avec un contenu différent déclenche une erreur. Le hash n’est pas une authentification de l’émetteur.
+
+La revue est un enregistrement séparé avec décision, réviseur et objectif facultatif. `portfolio_candidates` sélectionne la dernière décision `validee` par événement, renvoie des références et non la copie du dossier complet, et force `scope=private_teacher_review_only`, `publication_authorized=false` et `konnaxion_portfolio_written=false`. Une seconde décision explicite est nécessaire pour publier. Ces garde-fous locaux ne remplacent ni l’identité scolaire, ni les reçus authentifiés, ni une validation pédagogique. Voir [Architecture semantique](Architecture-semantique).
+
+### Repères dans le snapshot (lecture statique)
+
+- `tandem/portfolio_ledger.py` — `connect`, `session`, `attribuer`, `preuve`
+- `tests/test_portfolio_ledger.py` — `EvidenceLedgerTest`
+
+Documentation propriétaire: `docs/architecture-collaborative/11_LOT_CODE_MULTICANAL_2026_11_11.md`. Les fichiers de test sont des références présentes, non des tests réexécutés.
+
 Ekole explore une méthode de **production assistée par IA** : proposition d'objectifs, rédaction de notions, scénarisation des explications, génération de questions et suggestions d'activités. La méthode expérimentale et beaucoup de contenus ont été conçus avec l'aide de l'IA, **sans constituer une pédagogie officiellement validée**.
 
 ## Le point crucial : produire n'est pas approuver

@@ -1,5 +1,7 @@
 # Konstellation, MiniLab et expériences d'apprentissage
 
+> **Actualisation — 7 décembre 2026:** Les lots du 11 et du 23 novembre étendent l’aperçu enseignant synthétique et corrigent les contrôles inter-dépôts ; aucune admission scolaire réelle. Voir [Tandem et validation interdepots](Tandem-et-validation-interdepots). Les éléments datés ci-dessous restent des références historiques dans leur périmètre.
+
 ## Konstellation : explorer les relations
 
 **Konstellation Light** sert à parcourir des connaissances et leurs relations : une notion centrale et ses voisins, avec une limite réglable de **3 à 25 bulles** dans la version adaptée à Ekole. Un clic peut recentrer la carte sur une notion pour explorer ses liens.
