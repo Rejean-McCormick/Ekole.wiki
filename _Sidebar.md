@@ -1,3 +1,6 @@
+<!-- koa-wiki-source-review-20261223:navigation -->
+- [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23)
+
 **Ekole — Wiki**
 
 - [Accueil](Home.md)

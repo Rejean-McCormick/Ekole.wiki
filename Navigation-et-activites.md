@@ -1,5 +1,9 @@
 # Konstellation, MiniLab et expériences d'apprentissage
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **Complément du 23 décembre 2026.** La note propriétaire du 14 décembre distingue les slots déclarés dans les packs, les variantes de thème, les fichiers approuvés et les lots de production. Un média absent du rendu ou du snapshot ne justifie pas une nouvelle génération; vérifier d’abord les sources et le statut de revue. [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **Actualisation — 7 décembre 2026:** Les lots du 11 et du 23 novembre étendent l’aperçu enseignant synthétique et corrigent les contrôles inter-dépôts ; aucune admission scolaire réelle. Voir [Tandem et validation interdepots](Tandem-et-validation-interdepots). Les éléments datés ci-dessous restent des références historiques dans leur périmètre.
 
 ## Konstellation : explorer les relations

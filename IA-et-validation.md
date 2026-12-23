@@ -1,5 +1,9 @@
 # IA, qualité, provenance et revue pédagogique
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **Complément du 23 décembre 2026.** Une tâche terminée n’est pas une maîtrise scolaire; la provenance de l’observation, les critères et la validation humaine restent nécessaires. Aucune admission d’élève ni publication automatique n’est déduite. [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Évaluation et preuve locale ne sont pas la publication
 
 Le registre `tandem/portfolio_ledger.py` distingue attribution, observation, revue enseignant et candidats au portfolio. Une répétition identique de `event_ref` est idempotente ; une réutilisation avec un contenu différent est refusée. Le rapport conserve `maitrise_automatique: false` et l’export des candidats conserve `publication_authorized: false` et `konnaxion_portfolio_written: false`. Les 22 tests ciblés V11 (projection, registre, gate de publication) passent ; aucune autorité scolaire réelle n’est déduite. Voir [Tandem et validation interdepots](Tandem-et-validation-interdepots).

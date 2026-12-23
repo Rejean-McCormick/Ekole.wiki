@@ -1,5 +1,9 @@
 # Tandem et validation interdepots
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **Complément du 23 décembre 2026.** Les sources contiennent des outils de préparation de séance et de mission collaborative et une interface enseignant révisée. Kontexte décrit, Kompose compose, Akor propose la revue; Orgo possède le cycle des tâches et Konnaxion les projets/équipes/portfolios. Ékole garde les décisions pédagogiques. [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Résultat local V11 — 8 décembre 2026
 
 Les validateurs propriétaires Kontexte, Kompose, Ékole, Akor et le planificateur Orgo ont été exécutés sur les 17 missions du snapshot. Sept missions (63 étapes) passent les contrôles de conception, l'intention P2 et la demande P3 Akor ; les dix autres (29 étapes) sont refusées à l'export car les trois garanties explicites de sécurité ne sont pas établies. Les sept plans Orgo sont `REVIEW_ONLY` avec un rapport Worlds **simulé**, sans admission ni publication ; Orgo_Worlds est absent des archives. Onze cas négatifs ont été refusés. Les suites Ékole ciblées projection, registre de preuves et gate de publication passent 22 tests. Il ne s'agit ni d'une évaluation scolaire ni d'une exécution navigateur. La validation de forme P1 permet cinq états d'affichage ; elle ne vérifie pas l'état initial, contrôle supplémentaire assuré par Kompose/Akor. Voir [Architecture sémantique](Architecture-semantique).

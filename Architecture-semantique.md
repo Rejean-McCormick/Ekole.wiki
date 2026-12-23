@@ -1,5 +1,9 @@
 # Architecture sémantique d'Ekole
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **Complément du 23 décembre 2026.** Le moteur résout les variantes de thèmes sur les slots déclarés; les packs Québec et Pastorale restent propriétaires des cours et des autorisations. Le Pack 009 est candidat, non une validation réelle du rendu. [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Architecture collaborative : du scénario à la preuve d’apprentissage
 
 Le lot multicanal du 11 novembre est une implémentation partielle testable. Il sépare trois circuits, qui ne doivent pas devenir un seul état partagé.

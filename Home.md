@@ -1,5 +1,11 @@
 # Wiki Ekole — apprendre avec un réseau de connaissances
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **État vérifié du snapshot — 23 décembre 2026.** La composition statique des médias et la chaîne pédagogique enseignant sont documentées séparément des publications et des droits.
+>
+> **Version/périmètre : ** Moteur neutre local ; aucune admission scolaire réelle. Lire [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23) pour les sources, les limites et les preuves datées.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **Actualisation — 7 décembre 2026.** Les lots du 11 et du 23 novembre étendent l’aperçu enseignant synthétique et corrigent les contrôles inter-dépôts ; aucune admission scolaire réelle.
 
 - [Tandem et validation interdepots](Tandem-et-validation-interdepots)
